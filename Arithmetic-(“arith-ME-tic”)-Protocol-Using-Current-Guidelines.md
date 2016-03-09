@@ -1,4 +1,4 @@
-This is the best version of the new Arithmetic (“arith-ME-tic”) protocol under the current guidelines.
+This is the best we could come up with by applying the current guidelines.
 
 ## Usage
 
