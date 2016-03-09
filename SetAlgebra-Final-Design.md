@@ -1,4 +1,4 @@
-This is what Tony announced as our final decision, plus the preposition splitting specified by the guidelines and implemented by the importer (I think Tony just missed it).
+This is what Tony announced to swift-evolution as our final decision.[^1]
 
 ## Usage
 
@@ -53,3 +53,5 @@ protocol SetAlgebra : Equatable, ArrayLiteralConvertible {
   static func element(a: Element, isDisjointWith b: Element) -> Bool
 }
 ```
+
+[^1]: The only change is that we added the preposition splitting specified by the guidelines and implemented by the importer, i.e. `x.isSubset(of: y)` rather than `x.isSubsetOf(y)`.
