@@ -1,4 +1,4 @@
-This is what Tony announced to swift-evolution as our final decision.[^1]
+This is what Tony announced to swift-evolution as our final decision. [^1]
 
 ## Usage
 
