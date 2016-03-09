@@ -1,6 +1,7 @@
-This is the best `Arithmetic` (“arith-MEH-tic”) protocol we could come up with by applying the current guidelines.
+This is the best ``Arithmetic``\ [1]_ protocol we could come up with by applying the current guidelines. 
 
-## Usage
+Usage
+-----
 
 ```swift
 x = y.adding(z)
@@ -19,7 +20,8 @@ x = y.remainder(dividingBy: z)
 y.replaceWithRemainder(dividingBy: z) // y.remainder(dividingBy: z)
 ```
 
-## Declaration
+Declaration
+-----------
 
 ```swift
 protocol Arithmetic {
@@ -38,3 +40,5 @@ protocol Arithmetic {
   init()
 }
 ```
+
+.. [1] That’s  “arith-MEH-tic,” folks.
