@@ -1,5 +1,22 @@
-This is what Tony announced as our final decision, plus the preposition splitting that our guidelines specify
+This is what Tony announced as our final decision, plus the preposition splitting specified by the guidelines and implemented by the importer (I think Tony just missed it).
 
+## Usage
+
+```swift
+x = y.insertingContents(of: z)
+y.insertContents(of: z)         // y = y.insertingContents(of: z)
+
+x = y.intersection(z)
+y.intersect(z)                  // y = y.intersection(z)
+
+x = y.removingContents(of: z)
+y.removeContents(of: z)         // y = y.removingContents(of: z)
+
+x = y.invertingIntersection(z)
+y.invertIntersection(z)         // y = y.invertingIntersection(z)
+```
+
+## Declaration
 
 ```swift
 protocol SetAlgebra : Equatable, ArrayLiteralConvertible {
