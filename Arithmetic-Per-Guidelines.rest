@@ -1,4 +1,4 @@
-This is the best ``Arithmetic``\ [1]_ protocol we could come up with by applying the current guidelines. 
+This is the ``Arithmetic``\ [1]_ protocol under the current guidelines. 
 
 Usage
 -----
