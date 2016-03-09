@@ -8,7 +8,7 @@ x = y.adding(z)
 y.add(z)                              // y = y.adding(z)
 
 x = y.subtracting(z)
-y.subtract(z)                         // y = y.subtract(z)
+y.subtract(z)                         // y = y.subtracting(z)
 
 x = y.multiplied(by: z)
 y.multiply(by: z)                     // y = y.multiplied(by: z)
