@@ -56,4 +56,4 @@ protocol SetAlgebra : Equatable, ArrayLiteralConvertible {
 }
 ```
 
-.. [1] The only change is that we added the preposition splitting specified by the guidelines and implemented by the importer, i.e. `x.isSubset(of: y)` rather than `x.isSubsetOf(y)`.
+.. [1] The only change is that we added the preposition splitting specified by the guidelines and implemented by the importer, i.e. ``x.isSubset(of: y)`` rather than ``x.isSubsetOf(y)``.
