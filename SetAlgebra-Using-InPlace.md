@@ -1,4 +1,4 @@
-Best rendering of SetAlgebra using InPlace.
+`SetAlgebra` realized using an `InPlace` suffix. 
 
 ## Usage
 
