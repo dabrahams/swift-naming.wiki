@@ -1,6 +1,7 @@
-This is what Tony announced to swift-evolution as our final decision. [^1]
+This is what Tony announced to swift-evolution as our final decision. [1]_
 
-## Usage
+Usage
+-----
 
 ```swift
 x = y.insertingContents(of: z)
@@ -16,7 +17,8 @@ x = y.invertingIntersection(z)
 y.invertIntersection(z)         // y = y.invertingIntersection(z)
 ```
 
-## Declaration
+Declaration
+-----------
 
 ```swift
 protocol SetAlgebra : Equatable, ArrayLiteralConvertible {
@@ -54,4 +56,4 @@ protocol SetAlgebra : Equatable, ArrayLiteralConvertible {
 }
 ```
 
-[^1]: The only change is that we added the preposition splitting specified by the guidelines and implemented by the importer, i.e. `x.isSubset(of: y)` rather than `x.isSubsetOf(y)`.
+.. [1] The only change is that we added the preposition splitting specified by the guidelines and implemented by the importer, i.e. `x.isSubset(of: y)` rather than `x.isSubsetOf(y)`.
